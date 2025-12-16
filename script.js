@@ -67,9 +67,16 @@ console.log(coder.edad);
 
 //Escribe tu código aquí
 
-console.log(typeof 42);
-console.log(typeof null);
-console.log(typeof undefined);
+console.log(typeof variable1);
+console.log(typeof variable2);
+console.log(typeof variable3);
+console.log(typeof variable4);
+console.log(typeof variable5);
+console.log(typeof variable6);
+console.log(typeof variable7);
+console.log(typeof postre);
+console.log(typeof coder);
+
 
 
 //OPERADORES ARITMÉTICOS
